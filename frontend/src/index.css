@@ -3,9 +3,9 @@
 @import "tailwindcss";
 
 @theme {
-  --color-primary: #13ec80;
-  --color-secondary: #ff8c42;
-  --color-bg-dark: #102219;
+  --color-primary: #ec4899;
+  --color-secondary: #f472b6;
+  --color-bg-dark: #2b1024;
   --color-bg-light: var(--page-bg);
   --color-page-bg: var(--page-bg);
   --color-input-bg: var(--input-bg);
@@ -21,26 +21,26 @@
 :root {
   font-family: 'Space Grotesk', 'Noto Sans', sans-serif;
   --input-bg: #ffffff;
-  --input-border: rgba(19, 236, 128, 0.4);
-  --input-text: #102219;
+  --input-border: rgba(236, 72, 153, 0.4);
+  --input-text: #2b1024;
   --surface-bg: #ffffff;
-  --surface-border: #a8beb4;
-  --surface-muted: #e4ebe8;
-  --text-primary: #102219;
-  --text-muted: #4d5d55;
-  --page-bg: #f6f8f7;
+  --surface-border: #f9a8d4;
+  --surface-muted: #fde7f3;
+  --text-primary: #2b1024;
+  --text-muted: #a85574;
+  --page-bg: #fff5fb;
 }
 
 .dark {
-  --input-bg: #1a3328;
+  --input-bg: #2b1024;
   --input-border: rgba(255, 255, 255, 0.2);
   --input-text: #f6f8f7;
-  --surface-bg: #1a3328;
+  --surface-bg: #2b1024;
   --surface-border: rgba(255, 255, 255, 0.15);
-  --surface-muted: #243d30;
+  --surface-muted: #3b102f;
   --text-primary: #f6f8f7;
-  --text-muted: #9ca89f;
-  --page-bg: #102219;
+  --text-muted: #f9a8d4;
+  --page-bg: #1b0a18;
 }
 
 body {

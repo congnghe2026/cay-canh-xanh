@@ -5,10 +5,10 @@ export default {
   theme: {
     extend: {
       colors: {
-        primary: '#13ec80',
-        secondary: '#ff8c42',
-        'bg-dark': '#102219',
-        'bg-light': '#f6f8f7',
+        primary: '#ec4899',
+        secondary: '#f472b6',
+        'bg-dark': '#2b1024',
+        'bg-light': '#fff5fb',
       },
       fontFamily: {
         sans: ['Space Grotesk', 'Noto Sans', 'sans-serif'],
