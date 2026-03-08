@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #13ec80;
+  --color-secondary: #ff8c42;
+  --color-bg-dark: #102219;
+  --color-bg-light: var(--page-bg);
+  --color-page-bg: var(--page-bg);
+  --color-input-bg: var(--input-bg);
+  --color-input-border: var(--input-border);
+  --color-input-text: var(--input-text);
+  --color-surface-bg: var(--surface-bg);
+  --color-surface-border: var(--surface-border);
+  --color-surface-muted: var(--surface-muted);
+  --color-text-primary: var(--text-primary);
+  --color-text-muted: var(--text-muted);
+}
+
+:root {
+  font-family: 'Space Grotesk', 'Noto Sans', sans-serif;
+  --input-bg: #ffffff;
+  --input-border: rgba(19, 236, 128, 0.4);
+  --input-text: #102219;
+  --surface-bg: #ffffff;
+  --surface-border: #a8beb4;
+  --surface-muted: #e4ebe8;
+  --text-primary: #102219;
+  --text-muted: #4d5d55;
+  --page-bg: #f6f8f7;
+}
+
+.dark {
+  --input-bg: #1a3328;
+  --input-border: rgba(255, 255, 255, 0.2);
+  --input-text: #f6f8f7;
+  --surface-bg: #1a3328;
+  --surface-border: rgba(255, 255, 255, 0.15);
+  --surface-muted: #243d30;
+  --text-primary: #f6f8f7;
+  --text-muted: #9ca89f;
+  --page-bg: #102219;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: var(--page-bg);
+}
